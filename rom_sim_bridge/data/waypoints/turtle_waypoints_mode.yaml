@@ -1,0 +1,37 @@
+waypoints:
+  - name: AgAg
+    frame_id: map
+    pose:
+      position:
+        x: -0.74
+        y: -1.91
+        z: 0
+      orientation:
+        x: 0
+        y: 0
+        z: 0.707107
+        w: -0.707107
+  - name: MgMg
+    frame_id: map
+    pose:
+      position:
+        x: 1.32
+        y: 1.61
+        z: 0
+      orientation:
+        x: 0
+        y: 0
+        z: 0.707107
+        w: -0.707107
+  - name: MyaMya
+    frame_id: map
+    pose:
+      position:
+        x: -1.44
+        y: 1.51
+        z: 0
+      orientation:
+        x: 0
+        y: 0
+        z: 0.707107
+        w: -0.707107

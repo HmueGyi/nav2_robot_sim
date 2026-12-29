@@ -1,0 +1,12 @@
+# Push an edited/erased OccupancyGrid map to the robot-side bridge.
+# The bridge validates metadata, replaces the active map, publishes it on
+# /map + /map_metadata, and optionally saves it as <map_name>.pgm/.yaml.
+nav_msgs/OccupancyGrid map
+# If empty, overwrite the currently active map file on the robot.
+string map_name
+---
+# 1 = ok, -1 = not ok
+int16 status
+string message
+# Resolved map filename that was updated/saved (e.g. office_psa_read.yaml)
+string map_name

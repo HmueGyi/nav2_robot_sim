@@ -1,0 +1,33 @@
+waypoints:
+  - name: a
+    frame_id: map
+    pose:
+      position:
+        x: 1.64787
+        y: 0.00992948
+        z: 0
+      orientation:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+    scene_poses:
+      x: 1.5
+      y: 0.0
+      phi: 1.57
+  - name: b
+    frame_id: map
+    pose:
+      position:
+        x: 2.64787
+        y: 1.00992948
+        z: 0
+      orientation:
+        x: 0
+        y: 0
+        z: 0
+        w: 1
+    scene_poses:
+      x: 2.5
+      y: 1.0
+      phi: 0.0
